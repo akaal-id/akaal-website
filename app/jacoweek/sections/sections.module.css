@@ -1,0 +1,429 @@
+.section {
+  position: relative;
+  z-index: 2;
+  padding: calc(var(--section-pad-y) * 0.6) var(--container-pad-x);
+  background: var(--background);
+  border-bottom: 1px solid var(--dark-grey);
+  scroll-margin-top: 80px;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: hsl(var(--muted-foreground));
+  margin-bottom: 24px;
+}
+
+.statement {
+  margin: 0;
+  max-width: 980px;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  color: var(--text-secondary);
+}
+
+.statement em,
+.heading em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.heading {
+  margin: 0;
+  max-width: 900px;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  color: var(--foreground);
+}
+
+.lead {
+  margin: 24px 0 0;
+  max-width: 640px;
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--text-body);
+}
+
+/* ---------- cards ---------- */
+
+.cardWrap {
+  display: flex;
+}
+
+.card {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: linear-gradient(
+    160deg,
+    var(--card-gradient-start),
+    var(--card-gradient-mid) 55%,
+    var(--card-gradient-end)
+  );
+  box-shadow: var(--shadow-inset);
+  transition:
+    border-color var(--transition-smooth),
+    box-shadow var(--transition-smooth);
+}
+
+.card:hover {
+  border-color: var(--glow-purple-border);
+  box-shadow:
+    var(--shadow-inset-hover),
+    0 0 40px var(--glow-purple);
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--foreground);
+  background: var(--surface-active);
+  border: 1px solid var(--border-muted);
+}
+
+.index {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.cardTitle {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--foreground);
+}
+
+.cardBody {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.reasonGrid {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.clients {
+  margin-top: 48px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px 24px;
+}
+
+.clientsLabel {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: hsl(var(--muted-foreground));
+}
+
+.clientList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+
+.clientList li {
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--text-emphasis);
+  padding: 8px 14px;
+  border: 1px solid var(--border-muted);
+  border-radius: 999px;
+}
+
+/* ---------- benefits ---------- */
+
+.calc {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.calcBox {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--border-muted);
+  background: var(--surface-card);
+}
+
+.calcTotal {
+  border-color: var(--glow-purple-border);
+  background: var(--glow-purple);
+  box-shadow: 0 0 60px var(--glow-purple);
+}
+
+.calcValue {
+  font-family: var(--font-display);
+  font-size: clamp(44px, 6vw, 80px);
+  font-weight: 300;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: var(--foreground);
+}
+
+.calcTotal .calcValue {
+  font-weight: 600;
+}
+
+.calcLabel {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-subtle);
+}
+
+.calcOp {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 300;
+  color: var(--text-muted-alpha);
+}
+
+.benefitGrid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.tag {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--foreground);
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--surface-active);
+  border: 1px solid var(--border-muted);
+}
+
+.terms {
+  margin-top: 40px;
+  max-width: 820px;
+}
+
+.termsTitle {
+  margin: 0 0 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: hsl(var(--muted-foreground));
+}
+
+.termsList {
+  margin: 0;
+  padding-left: 18px;
+  font-family: var(--font-serif);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-subtle);
+}
+
+/* ---------- services ---------- */
+
+.serviceGrid {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.serviceCard {
+  gap: 16px;
+}
+
+.serviceHead {
+  display: flex;
+  align-items: center;
+}
+
+.serviceLogo {
+  width: 168px;
+  height: 64px;
+  object-fit: cover;
+  object-position: 18% 50%;
+  margin: -8px 0 -8px -22px;
+}
+
+:global([data-theme="light"]) .serviceLogo {
+  filter: var(--logo-filter);
+}
+
+.serviceName {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--foreground);
+}
+
+.metrics {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.metric {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  align-items: baseline;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.metricValue {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--foreground);
+  white-space: nowrap;
+}
+
+.metricLabel {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.serviceLink {
+  margin-top: auto;
+  padding-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--foreground);
+  transition: opacity var(--transition-fast);
+}
+
+.serviceLink:hover {
+  opacity: 0.7;
+}
+
+/* ---------- closing ---------- */
+
+.closing {
+  border-bottom: 0;
+}
+
+.closingInner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 1023px) {
+  .reasonGrid,
+  .benefitGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding: var(--section-pad-y) var(--container-pad-x);
+  }
+
+  .reasonGrid,
+  .benefitGrid {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+
+  .calc {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 4px;
+  }
+
+  .calcBox {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .lead {
+    font-size: 15px;
+  }
+
+  .metric {
+    grid-template-columns: 84px 1fr;
+  }
+}

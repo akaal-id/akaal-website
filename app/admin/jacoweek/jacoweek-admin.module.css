@@ -1,0 +1,109 @@
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-bottom: 24px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+}
+
+.export {
+  margin-left: auto;
+  padding: 10px 16px;
+  border-radius: 4px;
+  border: 1px solid var(--border-strong);
+  color: var(--foreground);
+}
+
+.export:hover {
+  border-color: var(--glow-purple-border);
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  text-align: left;
+  padding: 12px 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-subtle);
+  border-bottom: 1px solid var(--border-muted);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 14px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-emphasis);
+}
+
+.table a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sub {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--text-subtle);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.need {
+  max-width: 260px;
+  color: var(--text-secondary);
+}
+
+.overdue {
+  background: rgb(248 113 113 / 6%);
+}
+
+.flag {
+  display: block;
+  margin-top: 6px;
+  color: #f87171;
+}
+
+.statusForm {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.save {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 4px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--foreground);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
