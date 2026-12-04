@@ -17,6 +17,11 @@ import {
 import styles from "./navbar.module.css";
 import { SITE_LOGO_NEGATIVE } from "@/lib/constants/brand";
 
+/** Page labels that can't be derived from the URL slug; `short` is shown on narrow screens. */
+const PAGE_NAME_OVERRIDES: Record<string, { full: string; short: string }> = {
+  jacoweek: { full: "Jakarta Coffee Week", short: "Coffee Week" },
+};
+
 function getActivePageName(pathname: string): string {
   if (pathname === "/") return "Home";
   const segment = pathname.split("/").filter(Boolean).at(-1) ?? "";
@@ -35,6 +40,8 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [ecosystemOpen, setEcosystemOpen] = useState(false);
   const activePageName = getActivePageName(pathname);
+  const pageNameOverride =
+    PAGE_NAME_OVERRIDES[pathname.split("/").filter(Boolean).at(-1) ?? ""];
   const isPortfolioCaseStudy = /^\/portfolio\/[^/]+\/?$/.test(pathname);
   const isNewsroomArticle = /^\/newsroom\/[^/]+\/?$/.test(pathname);
 
@@ -83,7 +90,14 @@ export default function Navbar() {
               </Link>
             ) : (
               <Link href="/" className={styles.homeLink}>
-                {activePageName}
+                {pageNameOverride ? (
+                  <>
+                    <span className={styles.pageNameFull}>{pageNameOverride.full}</span>
+                    <span className={styles.pageNameShort}>{pageNameOverride.short}</span>
+                  </>
+                ) : (
+                  activePageName
+                )}
               </Link>
             )}
             <motion.button

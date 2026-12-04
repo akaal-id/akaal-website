@@ -41,7 +41,19 @@ export default function Why() {
           <span className={s.clientsLabel}>{JW_WHY.clientsLabel}</span>
           <ul className={s.clientList}>
             {JW_WHY.clients.map((c) => (
-              <li key={c}>{c}</li>
+              <li key={c.name}>
+                <img
+                  className={"large" in c && c.large ? `${s.clientLogo} ${s.clientLogoLarge}` : s.clientLogo}
+                  src={c.logo}
+                  alt={c.name}
+                  title={c.name}
+                  width={Math.round(c.width / 2)}
+                  height={36}
+                  loading="lazy"
+                  decoding="async"
+                  draggable={false}
+                />
+              </li>
             ))}
           </ul>
         </Reveal>

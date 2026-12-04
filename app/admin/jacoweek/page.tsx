@@ -81,7 +81,7 @@ export default async function JacoweekAdminPage() {
       <div className={cms.metaGlass}>
         <span>Campaign</span>
         <span className={cms.metaAccent}>·</span>
-        <span>Jacoweek 2026</span>
+        <span>Jakarta Coffee Week 2026</span>
       </div>
       <h1 className={cms.pageTitle}>Brand Check leads</h1>
       <p className={cms.pageDescription}>

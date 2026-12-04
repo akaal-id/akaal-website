@@ -6,7 +6,7 @@ export function slotText(phase: PromoPhase, slotsLeft: number | null) {
     return `${JW_PROMO.bonusSlots} pendaftar pertama dapat bonus diskon ${JW_PROMO.bonusDiscount}%`;
   }
   if (slotsLeft <= 0) {
-    return `Slot bonus sudah penuh. Diskon Jacoweek ${JW_PROMO.baseDiscount}% tetap berlaku.`;
+    return `Slot bonus sudah penuh. Diskon Jakarta Coffee Week ${JW_PROMO.baseDiscount}% tetap berlaku.`;
   }
   return `Sisa ${slotsLeft} dari ${JW_PROMO.bonusSlots} slot bonus ${JW_PROMO.bonusDiscount}%`;
 }

@@ -57,6 +57,20 @@
   color: inherit;
 }
 
+.pageNameShort {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .pageNameFull {
+    display: none;
+  }
+
+  .pageNameShort {
+    display: inline;
+  }
+}
+
 .portfolioBackLink {
   display: inline-flex;
   align-items: center;

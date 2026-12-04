@@ -30,7 +30,7 @@ function useAttribution() {
 function Result({ state }: { state: JwFormState }) {
   const firstName = (state.name ?? "").split(" ")[0];
   const followUp = waLink(
-    `Halo Akaal, saya ${state.name ?? ""} dari ${state.brand ?? ""}. Saya baru daftar Brand Check Jacoweek.`
+    `Halo Akaal, saya ${state.name ?? ""} dari ${state.brand ?? ""}. Saya baru daftar Brand Check Jakarta Coffee Week.`
   );
 
   if (state.status === "fallback") {
@@ -74,7 +74,7 @@ function Result({ state }: { state: JwFormState }) {
       ) : state.discount ? (
         <div className={styles.slotCard}>
           <span className={styles.slotNumber}>{state.discount}%</span>
-          <span>Slot bonus sudah penuh. Diskon Jacoweek {state.discount}% tetap berlaku untuk Anda.</span>
+          <span>Slot bonus sudah penuh. Diskon Jakarta Coffee Week {state.discount}% tetap berlaku untuk Anda.</span>
         </div>
       ) : null}
       <a className={styles.waButton} href={followUp} target="_blank" rel="noopener noreferrer">
@@ -129,7 +129,7 @@ export default function BrandCheck({
           </ul>
           <p className={styles.altContact}>
             Lebih cepat lewat chat?{" "}
-            <a href={waLink("Halo Akaal, saya mau klaim Brand Check Jacoweek.")} target="_blank" rel="noopener noreferrer">
+            <a href={waLink("Halo Akaal, saya mau klaim Brand Check Jakarta Coffee Week.")} target="_blank" rel="noopener noreferrer">
               WhatsApp {JW_WHATSAPP.display}
             </a>
           </p>
@@ -196,7 +196,7 @@ export default function BrandCheck({
               </div>
 
               <fieldset className={styles.fieldset}>
-                <legend className={styles.fieldLabel}>Peran Anda di Jacoweek</legend>
+                <legend className={styles.fieldLabel}>Peran Anda di Jakarta Coffee Week</legend>
                 <div className={styles.segmented}>
                   {[
                     { value: "exhibitor", label: "Exhibitor" },

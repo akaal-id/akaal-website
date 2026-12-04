@@ -11,7 +11,7 @@ export default function Benefits({ phase }: { phase: PromoPhase }) {
         <span className={s.label}>{JW_BENEFITS.label}</span>
         <Reveal>
           <h2 id="jw-benefit-title" className={s.heading}>
-            {closed ? "Promo Jacoweek sudah berakhir." : JW_BENEFITS.headline}
+            {closed ? "Promo Jakarta Coffee Week sudah berakhir." : JW_BENEFITS.headline}
           </h2>
           <p className={s.lead}>
             {closed
