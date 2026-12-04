@@ -11,6 +11,7 @@ import styles from "./admin-navbar.module.css";
 const ADMIN_LINKS = [
   { label: "Portfolio", href: "/admin/portofolio" },
   { label: "Newsroom", href: "/admin/newsroom" },
+  { label: "Jacoweek", href: "/admin/jacoweek" },
 ] as const;
 
 export default function AdminNavbar() {
