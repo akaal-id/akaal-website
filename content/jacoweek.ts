@@ -1,5 +1,5 @@
 /**
- * Akaal goes to Jacoweek 2026 — campaign page copy + promo config.
+ * Akaal goes to Jakarta Coffee Week 2026 — campaign page copy + promo config.
  * Change numbers and dates here only; components read from this file.
  * PROMO_DEADLINE must match the timestamp inside supabase/jacoweek.sql.
  */
@@ -23,15 +23,16 @@ export const JW_WHATSAPP = {
   display: "0851-7827-8435",
 } as const;
 
-/** Set to a file in /public (e.g. "/images/jacoweek/logo-jacoweek.png") once the organiser OKs it. */
-export const JW_EVENT_LOGO: string | null = null;
+/** Jakarta Coffee Week logo (black artwork on transparent). */
+export const JW_EVENT_LOGO: string | null = "/images/jacoweek/logo-jakarta-coffee-week.webp";
 
 export const JW_HERO = {
-  label: "[ Jacoweek 2026 · ICE BSD · 4–6 Des ]",
+  label: "[ Jakarta Coffee Week 2026 · ICE BSD · 4–6 Des ]",
   titleLine1: [
     { text: "Dari" },
-    { text: "Booth" },
-    { text: "Jacoweek", emphasize: true },
+    { text: "Jakarta", emphasize: true },
+    { text: "Coffee", emphasize: true },
+    { text: "Week", emphasize: true },
   ],
   titleLine2: [
     { text: "ke" },
@@ -40,14 +41,14 @@ export const JW_HERO = {
     { text: "Diingat.", emphasize: true },
   ],
   subtitle:
-    "Tim Akaal hadir di Jacoweek 2026 untuk bertemu roastery, kafe, dan brand F&B. Klaim Brand Check gratis, plus harga khusus Jacoweek dengan diskon hingga 30%.",
+    "Tim Akaal hadir di Jakarta Coffee Week 2026 untuk bertemu roastery, kafe, dan brand F&B. Klaim Brand Check gratis, plus harga khusus event dengan diskon hingga 30%.",
   primaryCta: "Klaim Brand Check Gratis",
   secondaryCta: "Lihat Benefit",
   statusEventDay:
-    "Tim kami ada di hall hari ini sampai tutup. Cari kaos hitam Akaal.",
-  statusAfter: `Terima kasih sudah mampir ke Jacoweek. Promo berlaku sampai ${JW_PROMO.deadlineLabel}.`,
+    "Tim Akaal ada di hall hari ini sampai acara selesai.",
+  statusAfter: `Terima kasih sudah mampir ke Jakarta Coffee Week. Promo berlaku sampai ${JW_PROMO.deadlineLabel}.`,
   statusClosed:
-    "Promo Jacoweek sudah berakhir. Brand Check gratis tetap bisa diklaim.",
+    "Promo Jakarta Coffee Week sudah berakhir. Brand Check gratis tetap bisa diklaim.",
 } as const;
 
 export const JW_WHY = {
@@ -77,19 +78,19 @@ export const JW_WHY = {
   ],
   clientsLabel: "Dipercaya oleh",
   clients: [
-    "Royal Agro Indonesia",
-    "Federal Oil",
-    "Unifiber",
-    "D-8 Halal Expo Indonesia",
-    "Pemprov DKI Jakarta",
+    { name: "Royal Agro Indonesia", logo: "/images/jacoweek/clients/royal-agro.webp", width: 173 },
+    { name: "Federal Oil", logo: "/images/jacoweek/clients/federal-oil.webp", width: 112, large: true },
+    { name: "Unifiber", logo: "/images/jacoweek/clients/unifiber.webp", width: 195 },
+    { name: "D-8 Halal Expo Indonesia", logo: "/images/jacoweek/clients/d8-halal-expo.webp", width: 338 },
+    { name: "Pemprov DKI Jakarta", logo: "/images/jacoweek/clients/pemprov-dki.webp", width: 309 },
   ],
 } as const;
 
 export const JW_BENEFITS = {
-  label: "[ benefit jacoweek ]",
-  headline: `Harga Jacoweek, hanya sampai ${JW_PROMO.deadlineLabel}.`,
+  label: "[ benefit jakarta coffee week ]",
+  headline: `Harga Jakarta Coffee Week, hanya sampai ${JW_PROMO.deadlineLabel}.`,
   intro:
-    "Semua pendaftar mendapat Brand Check gratis dan diskon Jacoweek. Sepuluh pendaftar pertama mendapat potongan tambahan.",
+    "Semua pendaftar mendapat Brand Check gratis dan diskon Jakarta Coffee Week. Sepuluh pendaftar pertama mendapat potongan tambahan.",
   items: [
     {
       tag: "Semua pendaftar",
@@ -98,7 +99,7 @@ export const JW_BENEFITS = {
     },
     {
       tag: "Semua pendaftar",
-      title: `Diskon Jacoweek ${JW_PROMO.baseDiscount}%`,
+      title: `Diskon Jakarta Coffee Week ${JW_PROMO.baseDiscount}%`,
       body: "Berlaku untuk semua layanan Creative, Studio, dan Labs, termasuk paket konten Akaal 30 Hari.",
     },
     {
@@ -113,7 +114,7 @@ export const JW_BENEFITS = {
     },
   ],
   calc: [
-    { value: `${JW_PROMO.baseDiscount}%`, label: "Harga Jacoweek" },
+    { value: `${JW_PROMO.baseDiscount}%`, label: "Harga Jakarta Coffee Week" },
     { value: `${JW_PROMO.bonusDiscount}%`, label: `Bonus ${JW_PROMO.bonusSlots} slot pertama` },
     { value: `${JW_PROMO.baseDiscount + JW_PROMO.bonusDiscount}%`, label: "Total diskon" },
   ],
@@ -181,7 +182,7 @@ export const JW_FORM = {
     "Instagram: konten, frekuensi, interaksi",
     "Foto produk dan kesiapan jualnya",
     "Website atau katalog",
-    "Booth Jacoweek Anda (untuk exhibitor)",
+    "Booth Jakarta Coffee Week Anda (untuk exhibitor)",
   ],
   submit: "Klaim Brand Check Saya",
   submitting: "Mengirim…",
@@ -210,7 +211,7 @@ export const JW_FORM = {
 
 export const JW_CLOSING = {
   headline: "Lebih suka ngobrol langsung?",
-  body: "Tanya apa saja soal Brand Check, harga Jacoweek, atau proyek Anda.",
+  body: "Tanya apa saja soal Brand Check, harga Jakarta Coffee Week, atau proyek Anda.",
 } as const;
 
 export function waLink(text: string) {

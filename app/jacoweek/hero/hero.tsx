@@ -55,7 +55,7 @@ export default function Hero({
   );
 
   return (
-    <section className={styles.hero} aria-label="Akaal goes to Jacoweek 2026">
+    <section className={styles.hero} aria-label="Akaal goes to Jakarta Coffee Week 2026">
       <div className={styles.grid} aria-hidden="true" />
       <div className={styles.ambient} aria-hidden="true">
         <div className={`${styles.orb} ${styles.orb1}`} />
@@ -73,10 +73,10 @@ export default function Hero({
           <img className={styles.akaalLogo} src={SITE_LOGO_NEGATIVE} alt="Akaal" draggable={false} />
           <span className={styles.goesTo}>goes to</span>
           {JW_EVENT_LOGO ? (
-            <img className={styles.eventLogo} src={JW_EVENT_LOGO} alt="Jacoweek 2026" draggable={false} />
+            <img className={styles.eventLogo} src={JW_EVENT_LOGO} alt="Jakarta Coffee Week 2026" draggable={false} />
           ) : (
             <span className={styles.eventWordmark}>
-              Jacoweek<span className={styles.eventYear}>2026</span>
+              Jakarta Coffee Week<span className={styles.eventYear}>2026</span>
             </span>
           )}
         </motion.div>

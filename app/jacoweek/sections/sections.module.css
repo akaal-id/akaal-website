@@ -143,11 +143,12 @@
 }
 
 .clients {
-  margin-top: 48px;
+  margin-top: 56px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-subtle);
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 12px 24px;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .clientsLabel {
@@ -164,16 +165,33 @@
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 10px;
+  align-items: center;
+  gap: 28px 56px;
 }
 
 .clientList li {
-  font-family: var(--font-display);
-  font-size: 15px;
-  color: var(--text-emphasis);
-  padding: 8px 14px;
-  border: 1px solid var(--border-muted);
-  border-radius: 999px;
+  display: flex;
+  align-items: center;
+}
+
+.clientLogo {
+  display: block;
+  height: 36px;
+  width: auto;
+  max-width: 200px;
+  object-fit: contain;
+  filter: var(--sponsor-logo-filter);
+  opacity: 0.85;
+  transition: opacity var(--transition-fast);
+}
+
+.clientLogoLarge {
+  height: 48px;
+  margin: -6px 0;
+}
+
+.clientLogo:hover {
+  opacity: 1;
 }
 
 /* ---------- benefits ---------- */
@@ -425,5 +443,18 @@
 
   .metric {
     grid-template-columns: 84px 1fr;
+  }
+
+  .clientList {
+    gap: 24px 32px;
+  }
+
+  .clientLogo {
+    height: 28px;
+  }
+
+  .clientLogoLarge {
+    height: 38px;
+    margin: -5px 0;
   }
 }

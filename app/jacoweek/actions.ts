@@ -32,7 +32,7 @@ function normalizeWhatsapp(raw: string) {
 function buildWaFallback(v: Record<string, string>, services: string[]) {
   return waLink(
     [
-      "Halo Akaal, saya mau klaim Brand Check Jacoweek.",
+      "Halo Akaal, saya mau klaim Brand Check Jakarta Coffee Week.",
       `Nama: ${v.full_name}`,
       `Brand: ${v.brand} (${v.category})`,
       `Instagram: @${v.instagram}`,
@@ -85,7 +85,7 @@ export async function submitBrandCheck(
   const wa = normalizeWhatsapp(values.whatsapp);
   if (!/^62\d{8,13}$/.test(wa)) fieldErrors.whatsapp = "Nomor WhatsApp belum valid. Contoh: 0812 3456 7890.";
   if (!/^[A-Za-z0-9._]{1,30}$/.test(values.instagram)) fieldErrors.instagram = "Isi username Instagram tanpa spasi, contoh: akaal.id.";
-  if (values.attendee_type !== "exhibitor" && values.attendee_type !== "visitor") fieldErrors.attendee_type = "Pilih peran Anda di Jacoweek.";
+  if (values.attendee_type !== "exhibitor" && values.attendee_type !== "visitor") fieldErrors.attendee_type = "Pilih peran Anda di Jakarta Coffee Week.";
   if (values.attendee_type === "exhibitor" && !values.booth) fieldErrors.booth = "Isi nomor booth, contoh: C23.";
   if (values.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) fieldErrors.email = "Format email belum valid.";
   if (!values.consent) fieldErrors.consent = "Centang persetujuan agar kami bisa mengirim Brand Check.";

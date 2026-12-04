@@ -10,9 +10,9 @@ import Services from "./sections/services";
 import BrandCheck from "./brand-check/brand-check";
 import Closing from "./sections/closing";
 
-const title = "Akaal goes to Jacoweek 2026 · Brand Check Gratis";
+const title = "Akaal goes to Jakarta Coffee Week 2026 · Brand Check Gratis";
 const description =
-  "Klaim Brand Check gratis dari Akaal dan harga khusus Jacoweek dengan diskon hingga 30% untuk branding, konten, dan website brand kopi dan F&B Anda.";
+  "Klaim Brand Check gratis dari Akaal dan harga khusus Jakarta Coffee Week dengan diskon hingga 30% untuk branding, konten, dan website brand kopi dan F&B Anda.";
 
 export const metadata: Metadata = {
   title,

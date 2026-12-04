@@ -118,9 +118,13 @@
   user-select: none;
 }
 
-:global([data-theme="light"]) .akaalLogo,
-:global([data-theme="light"]) .eventLogo {
+:global([data-theme="light"]) .akaalLogo {
   filter: var(--logo-filter);
+}
+
+/* Event logo is already black-on-white artwork, show it as-is on light. */
+:global([data-theme="light"]) .eventLogo {
+  filter: none;
 }
 
 .goesTo {
@@ -133,9 +137,12 @@
 }
 
 .eventLogo {
-  height: 30px;
+  height: 64px;
   width: auto;
   display: block;
+  user-select: none;
+  /* Source artwork is black; flip it to white on the dark theme. */
+  filter: invert(1);
 }
 
 .eventWordmark {
@@ -295,9 +302,12 @@
     margin-bottom: 28px;
   }
 
-  .akaalLogo,
-  .eventLogo {
+  .akaalLogo {
     height: 22px;
+  }
+
+  .eventLogo {
+    height: 48px;
   }
 
   .eventWordmark {

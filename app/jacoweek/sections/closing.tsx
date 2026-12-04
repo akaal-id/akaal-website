@@ -15,7 +15,7 @@ export default function Closing() {
             <p className={s.lead}>{JW_CLOSING.body}</p>
           </div>
           <Button
-            href={waLink("Halo Akaal, saya lihat halaman Jacoweek dan mau tanya soal Brand Check.")}
+            href={waLink("Halo Akaal, saya lihat halaman Jakarta Coffee Week dan mau tanya soal Brand Check.")}
             target="_blank"
             rel="noopener noreferrer"
           >
